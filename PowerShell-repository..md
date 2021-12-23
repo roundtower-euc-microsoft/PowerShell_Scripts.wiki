@@ -5,4 +5,13 @@ Part of the design goal behind the PowerShell scripts is to make use of configur
 The format for the config files is JSON. JSON allows for a key/value pairing that can be imported natively in PowerShell:
 
 { 'key' : 'Value' }
- 
+
+For a migration script you would set:
+{
+'SourceTenantName' : 'OldDomain.onmicrosoft.com',
+'DestinationTenantName' : 'NewDomain.onmicrosoft.com',
+}
+
+In PowerShell:
+$Config = Get-Content -path "Config.JSON" | ConvertFrom-JSON
+$temp = $Config.SourceTenantName
