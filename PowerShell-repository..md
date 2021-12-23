@@ -1,0 +1,3 @@
+The end user computing PowerShell repository.
+
+Part of the design goal behind the PowerShell scripts is to make use of configuration files to eliminate the need to modify scripts between projects. In addition, the configuration files will help eliminate the need for input at runtime. The process can then be verified to produce data files that can become artifacts to validate and document the results of the processes. 
