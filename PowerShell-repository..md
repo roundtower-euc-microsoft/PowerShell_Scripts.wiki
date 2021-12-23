@@ -6,12 +6,12 @@ The format for the config files is JSON. JSON allows for a key/value pairing tha
 
 { 'key' : 'Value' }
 
-For a migration script you would set:
-{
-'SourceTenantName' : 'OldDomain.onmicrosoft.com',
-'DestinationTenantName' : 'NewDomain.onmicrosoft.com',
-}
+For a migration script you would create a config file:<br>
+{<br>
+'SourceTenantName' : 'OldDomain.onmicrosoft.com',<br>
+'DestinationTenantName' : 'NewDomain.onmicrosoft.com'<br>
+}<br>
 
-In PowerShell:
-$Config = Get-Content -path "Config.JSON" | ConvertFrom-JSON
+In PowerShell:<br>
+$Config = Get-Content -path "Config.JSON" | ConvertFrom-JSON<br>
 $temp = $Config.SourceTenantName
